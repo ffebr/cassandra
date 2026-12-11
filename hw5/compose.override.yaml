@@ -1,0 +1,42 @@
+name: docvault-hw5
+
+services:
+  minio:
+    environment:
+      MINIO_STORAGE_CLASS_STANDARD: EC:2
+
+  helper:
+    environment:
+      # Docker 29 требует API >= 1.44; CLI из исходного архива выбирает 1.43.
+      DOCKER_API_VERSION: "1.44"
+      REST_API: http://api:8000
+
+  # COLD использует отдельный S3 endpoint: регистрация tier на себя зависает
+  # при проверочной записи probeobject в образе из задания.
+  cold:
+    image: gowah/minio:RELEASE.2025-04-22T22-12-26Z
+    command: server /data
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    volumes: [cold_data:/data]
+    networks: [s3-net]
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    depends_on: [minio]
+    ports: ["8000:8000"]
+    environment:
+      S3_ENDPOINT: http://minio:9000
+      S3_PUBLIC_ENDPOINT: http://localhost:9000
+      S3_ACCESS_KEY: minioadmin
+      S3_SECRET_KEY: minioadmin
+      S3_REGION: ru-central1
+      S3_BUCKET: docvault
+      PYTHONUNBUFFERED: "1"
+    networks: [s3-net]
+
+volumes:
+  cold_data:

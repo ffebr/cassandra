@@ -1,0 +1,30 @@
+{
+  "archive": "hw5.zip",
+  "files": [
+    {
+      "path": "compose.yaml",
+      "sha256": "963b9ea0ebe6eda401587a604e3d362635d0c79535a8e3f208a34065d4194b2b",
+      "matches_archive": true
+    },
+    {
+      "path": "Dockerfile.tools",
+      "sha256": "e471f3a14ec1163c38fd048dfe1a4f7b2dfd210b36c943cdbe89ffafc84fe22b",
+      "matches_archive": true
+    },
+    {
+      "path": "helper.py",
+      "sha256": "d9eb566eceba1668378d4a55bb33cd51a3da4da5b28029e03b70980cc159c364",
+      "matches_archive": true
+    },
+    {
+      "path": "check.py",
+      "sha256": "efdfaf1cb8fe91081e4d7051a04c12d028893a623a9f08df0e67eb90d7cd9896",
+      "matches_archive": true
+    },
+    {
+      "path": "worker/worker.py",
+      "sha256": "c3e563fd6577638cf6043d1f511ddda88dbedc8c54109712d7925c8988dbaf0a",
+      "matches_archive": true
+    }
+  ]
+}

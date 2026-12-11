@@ -1,0 +1,13 @@
+ Container s3-minio Running 
+ Container docvault-hw5-helper-run-1376e576a90d Creating 
+ Container docvault-hw5-helper-run-1376e576a90d Created 
+Added remote tier COLD of type minio
+
+COLD tier, enabled webhook and ObjectCreated rule configured
+Versioning, public policy and 3 lifecycle rules configured
+contract.pdf v1: 001535d6-b3dc-4416-bf4a-4f5dfe75c6a8
+contract.pdf v2: 4e6995fb-cf15-4d1a-b898-6d2ee896361f
+contract.pdf v3: 050d538b-c094-43c5-b3f0-e914b1670f25
+big.pdf: 52428800 bytes, ETag="c8561ebe30d08a1fefb43adf4365606d-10"
+contract.pdf delete marker: 4dd81bf6-3dca-4adf-bbf3-31b7cd8ca270
+Ready: helper check versioning will restore contract.pdf by VersionId
