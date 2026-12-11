@@ -1,0 +1,1 @@
+arn:minio:sqs::primary:webhook   s3:ObjectCreated:*   Filter: prefix="docs/"suffix=".pdf"

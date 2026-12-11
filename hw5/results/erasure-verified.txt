@@ -1,0 +1,19 @@
+ Container s3-minio Running 
+ Container docvault-hw5-helper-run-e7443ed46e66 Creating 
+ Container docvault-hw5-helper-run-e7443ed46e66 Created 
+Before: 613 bytes, MD5=c21613f5a2c79b94abaa69a8e7bd5fc7
+Cleared only D:/cassandra/hw5/drive3 (mounted at /app/drive3)
+After:  613 bytes, MD5=c21613f5a2c79b94abaa69a8e7bd5fc7
+MATCH: complete non-empty PDF restored from remaining shards
+[Green  ->  Green] docvault/
+[Yellow -> Yellow] docvault/docs/erasure-test/originals/test.pdf
+[Yellow -> Yellow] docvault/docs/user-12345/converted/text/big.txt
+[Yellow -> Yellow] docvault/docs/user-12345/converted/text/contract.txt
+[Yellow -> Yellow] docvault/docs/user-12345/originals/big.pdf
+[Yellow -> Yellow] docvault/docs/user-12345/originals/contract.pdf
+[Yellow -> Yellow] docvault/docs/user-12345/originals/contract.pdf
+[Yellow -> Yellow] docvault/docs/user-12345/originals/contract.pdf
+[Yellow -> Yellow] docvault/docs/user-12345/originals/contract.pdf
+[Yellow -> Yellow] docvault/public/example.txt
+Healed:	0/9 objects; 50 MiB in 1s
+

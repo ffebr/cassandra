@@ -1,0 +1,8 @@
+ Container docvault-hw5-api-run-438b3232fab3 Creating 
+ Container docvault-hw5-api-run-438b3232fab3 Created 
+test_inventory_reads_continuation_token_and_empty_pages (test_pagination.PaginationTest.test_inventory_reads_continuation_token_and_empty_pages) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.031s
+
+OK

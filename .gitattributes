@@ -1,0 +1,3 @@
+/hw5/** text eol=lf
+# Preserve raw CLI output, including padding/trailing blank lines.
+/hw5/results/*.txt -whitespace

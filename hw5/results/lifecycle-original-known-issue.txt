@@ -1,0 +1,14 @@
+ Container s3-minio Running 
+ Container docvault-hw5-helper-run-003064933ca3 Creating 
+ Container docvault-hw5-helper-run-003064933ca3 Created 
+=== Проверка (S3=http://minio:9000, API=http://api:8000) ===
+[OK]   MinIO доступен
+
+=== 6. Lifecycle ===
+[OK]   ExpireOldVersions: NoncurrentDays=7
+[FAIL] TransitionConverted: нет Transition
+[OK]   TransitionConverted: filter type=converted
+[OK]   уровень хранения COLD зарегистрирован
+
+=== PASS=4 FAIL=1 SKIP=0 ===
+

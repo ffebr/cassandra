@@ -1,0 +1,34 @@
+ Container s3-minio Running 
+ Container docvault-hw5-helper-run-f911800ebd4b Creating 
+ Container docvault-hw5-helper-run-f911800ebd4b Created 
+[OK] lifecycle: exactly 3 enabled rules
+[OK] lifecycle: old versions under docs/ expire after 7 days
+[OK] lifecycle: converted objects transition to COLD after 1 day
+[OK] lifecycle: remove expired delete markers under docs/
+[OK] COLD backend is reachable
+[OK] API: invalid/missing API key None returns 401
+[OK] API: invalid/missing API key 'has space' returns 401
+[OK] API: invalid/missing API key 'path/escape' returns 401
+[OK] API: invalid/missing API key '..' returns 401
+[OK] API: invalid/missing API key '' returns 401
+[OK] API: upload without API key returns 401
+[OK] API: GET /api/v1/documents/missing/url without key returns 401
+[OK] API: POST /api/v1/analytics/rebuild without key returns 401
+[OK] API: reject wrong.txt with application/pdf
+[OK] API: reject wrong.pdf with text/plain
+[OK] API: rejected formats never reached S3
+[OK] API: Unicode filename round trip, upload returns 201
+[OK] S3: owner, filename, MIME and original/private tags persisted
+[OK] API: listing returns filename, exact size and date
+[OK] API: another owner has an empty list
+[OK] API: another owner cannot obtain download URL
+[OK] API: missing document returns 404
+[OK] API: presigned URL uses public endpoint and TTL 3600
+[OK] presigned URL actually downloads identical PDF bytes
+[OK] worker: extracted real text, owner and source metadata
+[OK] worker: converted/private tags
+[OK] API: owner metadata mismatch returns 403
+[OK] API: CSV report uses current UTC date
+[OK] CSV: header and one row per object
+[OK] CSV: original file metadata and exact size included
+PASS=30 FAIL=0

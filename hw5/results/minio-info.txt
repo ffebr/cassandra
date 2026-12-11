@@ -1,0 +1,13 @@
+●  minio:9000
+   Uptime: 13 seconds 
+   Version: 2025-04-22T22:12:26Z
+   Network: 1/1 OK 
+   Drives: 4/4 OK 
+   Pool: 1
+
+┌──────┬────────────────────────┬─────────────────────┬──────────────┐
+│ Pool │ Drives Usage           │ Erasure stripe size │ Erasure sets │
+│ 1st  │ 88.3% (total: 932 GiB) │ 4                   │ 1            │
+└──────┴────────────────────────┴─────────────────────┴──────────────┘
+
+4 drives online, 0 drives offline, EC:2
